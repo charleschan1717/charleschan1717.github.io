@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=11">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         {"@type": "CollegeOrUniversity", "name": "Hunan University of Technology and Business", "url": "https://www.hutb.edu.cn/"},
         {"@type": "Organization", "name": "Xiangjiang Laboratory", "url": "https://hunan.gov.cn/topic/hnsz/szmtbd/202507/t20250728_33750979.html"}
       ],
-      "knowsAbout": ["Spatiotemporal learning", "GeoAI", "AI for Earth", "Environmental forecasting"]
+      "knowsAbout": ["Spatiotemporal learning", "GeoAI", "Transportation", "AI for Earth", "Environmental forecasting"]
     }
   </script>
 </head>
@@ -55,7 +55,7 @@
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true"><span>SPATIOTEMPORAL LEARNING</span><span>GEOAI</span><span>EARTH & ENVIRONMENTAL SYSTEMS</span></div>
+    <div class="ticker" aria-hidden="true"><span>SPATIOTEMPORAL LEARNING</span><span>GEOAI</span><span>TRANSPORTATION</span><span>EARTH & ENVIRONMENTAL SYSTEMS</span></div>
 
     <section class="profile page" id="profile">
       <aside class="profile-side">
@@ -70,7 +70,7 @@
       <div class="profile-main">
         <div class="profile-name-row"><h2>Dapei Chen<span>.</span></h2><p lang="zh-CN">陈达沛</p></div>
         <p class="profile-lead">I am a senior undergraduate student majoring in Artificial Intelligence at <a href="https://www.hutb.edu.cn/" target="_blank" rel="noopener">Hunan University of Technology and Business</a>, advised by Bo Wu</a>. I also work as a Student Research Assistant at Xiangjiang Laboratory</a>.</p>
-        <p class="profile-body">My research focuses on spatiotemporal learning and GeoAI. I am interested in modeling geographic structure, physical interactions, and multiple plausible futures for urban and environmental systems. My first-author work has appeared at PRICAI 2026, the IEEE ICDM 2026 BlueSky Track, and ACM SIGSPATIAL 2026 GeoAI.</p>
+        <p class="profile-body">My research focuses on spatiotemporal learning and GeoAI. I am interested in modeling geographic structure, physical interactions, and multiple plausible futures for urban transportation and environmental systems. My first-author work has appeared at PRICAI 2026, the IEEE ICDM 2026 BlueSky Track, and ACM SIGSPATIAL 2026 GeoAI.</p>
 
         <div class="profile-links" aria-label="Profile links">
           <a href="mailto:chandapei463@gmail.com">Email <span>↗</span></a>
@@ -78,69 +78,81 @@
           <a href="https://www.linkedin.com/in/dapei-chen-5669633b3/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
         </div>
 
-        <div class="profile-interests"><span>Spatiotemporal Learning</span><span>GeoAI</span><span>AI for Earth</span></div>
+        <div class="profile-interests"><span>Spatiotemporal Learning</span><span>GeoAI</span><span>Transportation</span><span>AI for Earth</span></div>
       </div>
     </section>
 
     <section class="section page publications" id="publications">
       <div class="section-content">
-        <h2 class="publication-title">Publications</h2>
-
+        <h2 class="publication-title">Selected papers</h2>
         <div class="publication-gallery">
 
-          <!-- 1. EviDiff-ST -->
-          <article class="publication-feature">
+          <article class="publication-feature" id="evidiff">
             <div class="publication-copy">
-              <div>
-                <p class="publication-venue">ACM SIGSPATIAL GeoAI · 2026</p>
-                <h3>
-                  <a href="https://doi.org/10.1145/3849726.3856100"
-                     target="_blank"
-                     rel="noopener noreferrer"
-                     style="color: inherit; text-decoration: none;">
-                    EviDiff-ST: Reconstruction-Free Spatiotemporal Forecasting over Unobserved Regions
-                  </a>
-                </h3>
-                <p class="publication-doi">
-                  <a href="https://doi.org/10.1145/3849726.3856100"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    DOI: 10.1145/3849726.3856100 ↗
-                  </a>
-                </p>
+              <p class="publication-venue">ACM SIGSPATIAL · GeoAI Workshop · 2026</p>
+              <h3>EviDiff-ST: Reconstruction-Free Spatiotemporal Forecasting over Unobserved Regions</h3>
+              <p class="publication-authors"><strong>Dapei Chen</strong> and Di Zhu</p>
+              <p class="paper-note">EviDiff-ST uses observations from nearby sites to forecast traffic and air quality in regions with no local measurement history.</p>
+              <div class="publication-links">
+                <a class="pdf" href="https://drive.google.com/file/d/17O-0NAf9YaMQ5WGIo5dKp83z6jXb4LZ5/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Read EviDiff-ST PDF in Google Drive">Read PDF <span aria-hidden="true">↗</span></a>
+                <a href="https://doi.org/10.1145/3849726.3856100" target="_blank" rel="noopener noreferrer">DOI: 10.1145/3849726.3856100 ↗</a>
               </div>
-              <p class="publication-authors"><strong>D. Chen</strong>, et al.</p>
             </div>
             <figure>
-              <img src="evidiff-framework.png" alt="EviDiff-ST model framework showing source refinement, evidence propagation, and adaptive readout">
+              <a href="evidiff-framework.png" target="_blank" rel="noopener" aria-label="Enlarge EviDiff-ST figure">
+                <img src="evidiff-framework.png" alt="EviDiff-ST propagation from monitored stations to locations inside an unobserved region">
+              </a>
             </figure>
           </article>
 
-          <!-- 2. TReST -->
-          <article class="publication-feature">
+          <article class="publication-feature" id="trest">
             <div class="publication-copy">
-              <div>
-                <p class="publication-venue">PRICAI · 2026</p>
-                <h3>TReST: Trend-Guided Residual Spatio-Temporal Modeling for Traffic Forecasting</h3>
+              <p class="publication-venue">PRICAI · 2026 · Accepted</p>
+              <h3>TReST: Trend-Guided Residual Spatio-Temporal Modeling for Traffic Forecasting</h3>
+              <p class="publication-authors"><strong>Dapei Chen</strong>, Yumeng Guo, and Bo Wu</p>
+              <p class="paper-note">TReST learns to correct forecasts of highway traffic flow and metro ridership based on recent trends and daily patterns.</p>
+              <div class="publication-links">
+                <a class="pdf" href="https://drive.google.com/file/d/1PRCJO9RszXlRD4wBHC7u0mSfYZWw543p/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Read TReST PDF in Google Drive">Read PDF <span aria-hidden="true">↗</span></a>
               </div>
-              <p class="publication-authors"><strong>D. Chen</strong>, et al.</p>
             </div>
             <figure>
-              <img src="trest-framework.png" alt="TReST model framework with trend-guided baseline and residual spatiotemporal branches">
+              <a href="trest-framework.png" target="_blank" rel="noopener" aria-label="Enlarge TReST figure">
+                <img src="trest-framework.png" alt="TReST trend forecast and learned corrections for traffic flow and ridership">
+              </a>
             </figure>
           </article>
 
-          <!-- 3. ICDM BlueSky -->
-          <article class="publication-feature">
+          <article class="publication-feature" id="fcm">
             <div class="publication-copy">
-              <div>
-                <p class="publication-venue">IEEE ICDM BlueSky Track · 2026</p>
-                <h3>The Future Is Not One Sequence: A BlueSky Agenda for Future Contingency Mining</h3>
+              <p class="publication-venue">IEEE ICDM · BlueSky Track · 2026 · Accepted</p>
+              <h3>The Future Is Not One Sequence: A BlueSky Agenda for Future Contingency Mining</h3>
+              <p class="publication-authors"><strong>Dapei Chen</strong>, Mengda Chu, and Yufan Huang</p>
+              <p class="paper-note">We propose tracking how possible futures diverge and revising them as new evidence arrives.</p>
+              <div class="publication-links">
+                <a class="pdf" href="https://drive.google.com/file/d/11wlZ1nUeAt9Xp62S-Rtt5-XzYrMaGwPt/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Read FCM PDF in Google Drive">Read PDF <span aria-hidden="true">↗</span></a>
               </div>
-              <p class="publication-authors"><strong>D. Chen*</strong>, et al.</p>
             </div>
             <figure>
-              <img src="fcm-framework.png" alt="Future Contingency Mining framework showing candidate futures, branching outcomes, and evidence-driven revision">
+              <a href="fcm-framework.png" target="_blank" rel="noopener" aria-label="Enlarge FCM figure">
+                <img src="fcm-framework.png" alt="Proposed Future Contingency Graph with branching outcomes and updates from new evidence">
+              </a>
+            </figure>
+          </article>
+
+          <article class="publication-feature" id="airscan">
+            <div class="publication-copy">
+              <p class="publication-venue">Unpublished manuscript · 2026</p>
+              <h3>AirScan: Multi-View Geo-Wind Scanning for Air Quality Forecasting</h3>
+              <p class="publication-authors"><strong>Dapei Chen</strong>, Xiangping Zheng, Yumeng Guo, and Bo Wu</p>
+              <p class="paper-note">AirScan uses station locations and wind direction to forecast PM₂.₅ concentrations.</p>
+              <div class="publication-links">
+                <a class="pdf" href="https://drive.google.com/file/d/1_iLCTJAKja9ZEQ4OBQ0qCP9Rsg0kWpl1/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Read AirScan PDF in Google Drive">Read PDF <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <figure>
+              <a href="airscan-framework.png" target="_blank" rel="noopener" aria-label="Enlarge AirScan figure">
+                <img src="airscan-framework.png" alt="AirScan station orderings based on geography and wind direction">
+              </a>
             </figure>
           </article>
 
